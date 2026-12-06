@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=Adobe_Certified&message=Business_Practitioner_Expert&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="Adobe Certified Business Practitioner Expert" />
+  <img src="https://img.shields.io/static/v1?label=Adobe Certified&message=Business Practitioner Expert&color=70A5FD&labelColor=1A1B27&style=rounded-square" alt="Adobe Certified Business Practitioner Expert" />
 </p>
 
 ```yaml
@@ -45,11 +45,11 @@ I work primarily with **Adobe Campaign Classic (v7/v8)** across platform adminis
 
 | Category | Technologies |
 | :--- | :--- |
-| **Adobe & Marketing Automation** | <img src="https://img.shields.io/static/v1?label=Adobe&message=Campaign_Classic_v7%2Fv8&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="Adobe Campaign Classic v7/v8" /> <img src="https://img.shields.io/static/v1?label=Automation&message=Mautic&color=70A5FD&labelColor=1A1B27&style=flat-square&logo=mautic&logoColor=white" alt="Mautic" /> |
-| **Programming & Scripting** | <img height="32" src="https://skillicons.dev/icons?i=python,js,bash&theme=dark" alt="Python, JavaScript, and Bash" /> &nbsp; <img src="https://img.shields.io/static/v1?label=Query&message=SQL&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="SQL" /> <img src="https://img.shields.io/static/v1?label=Markup&message=XML&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="XML" /> |
+| **Adobe & Marketing Automation** | <img src="https://img.shields.io/static/v1?label=Adobe&message=Campaign Classic v7%2Fv8&color=70A5FD&labelColor=1A1B27&style=rounded-square" alt="Adobe Campaign Classic v7/v8" /> <img src="https://img.shields.io/static/v1?label=Automation&message=Mautic&color=70A5FD&labelColor=1A1B27&style=rounded-square&logo=mautic&logoColor=white" alt="Mautic" /> |
+| **Programming & Scripting** | <img height="32" src="https://skillicons.dev/icons?i=python,js,bash&theme=dark" alt="Python, JavaScript, and Bash" /> &nbsp; <img src="https://img.shields.io/static/v1?label=Query&message=SQL&color=70A5FD&labelColor=1A1B27&style=rounded-square" alt="SQL" /> <img src="https://img.shields.io/static/v1?label=Markup&message=XML&color=70A5FD&labelColor=1A1B27&style=rounded-square" alt="XML" /> |
 | **Infrastructure** | <img height="32" src="https://skillicons.dev/icons?i=linux,docker,nginx,git&theme=dark" alt="Linux, Docker, Nginx, and Git" /> |
 | **Databases** | <img height="32" src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL and PostgreSQL" /> |
-| **VoIP & Networking** | <img src="https://img.shields.io/static/v1?label=VoIP&message=Asterisk&color=70A5FD&labelColor=1A1B27&style=flat-square&logo=asterisk&logoColor=white" alt="Asterisk" /> <img src="https://img.shields.io/static/v1?label=Dialer&message=VICIdial&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="VICIdial" /> <img src="https://img.shields.io/static/v1?label=Protocol&message=SIP&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="SIP" /> <img src="https://img.shields.io/static/v1?label=Network&message=TCP%2FIP&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="TCP/IP" /> |
+| **VoIP & Networking** | <img src="https://img.shields.io/static/v1?label=VoIP&message=Asterisk&color=70A5FD&labelColor=1A1B27&style=rounded-square&logo=asterisk&logoColor=white" alt="Asterisk" /> <img src="https://img.shields.io/static/v1?label=Dialer&message=VICIdial&color=70A5FD&labelColor=1A1B27&style=rounded-square" alt="VICIdial" /> <img src="https://img.shields.io/static/v1?label=Protocol&message=SIP&color=70A5FD&labelColor=1A1B27&style=rounded-square" alt="SIP" /> <img src="https://img.shields.io/static/v1?label=Network&message=TCP%2FIP&color=70A5FD&labelColor=1A1B27&style=rounded-square" alt="TCP/IP" /> |
 
 ---
 
@@ -64,8 +64,8 @@ I work primarily with **Adobe Campaign Classic (v7/v8)** across platform adminis
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=Virtualization&message=Proxmox&color=BF91F3&labelColor=1A1B27&style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox badge" />
-  <img src="https://img.shields.io/static/v1?label=Identity&message=Keycloak&color=BF91F3&labelColor=1A1B27&style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak badge" />
+  <img src="https://img.shields.io/static/v1?label=Virtualization&message=Proxmox&color=BF91F3&labelColor=1A1B27&style=rounded-square&logo=proxmox&logoColor=white" alt="Proxmox badge" />
+  <img src="https://img.shields.io/static/v1?label=Identity&message=Keycloak&color=BF91F3&labelColor=1A1B27&style=rounded-square&logo=keycloak&logoColor=white" alt="Keycloak badge" />
 </p>
 
 ---
@@ -91,10 +91,10 @@ I work primarily with **Adobe Campaign Classic (v7/v8)** across platform adminis
 
 <p align="center">
   <a href="https://www.linkedin.com/in/surajkushwaha027/">
-    <img src="https://img.shields.io/static/v1?label=LinkedIn&message=surajkushwaha027&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="LinkedIn profile link" />
+    <img src="https://img.shields.io/static/v1?label=LinkedIn&message=surajkushwaha027&color=70A5FD&labelColor=1A1B27&style=rounded-square" alt="LinkedIn profile link" />
   </a>
   <a href="mailto:surajkushwaha027@gmail.com">
-    <img src="https://img.shields.io/static/v1?label=Email&message=surajkushwaha027@gmail.com&color=38BDAE&labelColor=1A1B27&style=flat-square" alt="Email contact link" />
+    <img src="https://img.shields.io/static/v1?label=Email&message=surajkushwaha027@gmail.com&color=38BDAE&labelColor=1A1B27&style=rounded-square" alt="Email contact link" />
   </a>
 </p>
 
