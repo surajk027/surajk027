@@ -8,5 +8,4 @@
   <rect x="0" y="0" width="6" height="38" fill="#C1121F" />
   <text x="20" y="24" font-family="'Montserrat', 'Helvetica Neue', 'Liberation Sans', Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="2.4" fill="#FDF0D5">TECH STACK</text>
   <rect x="156" y="13" width="722" height="12" fill="url(#hatchBar)" />
-  <text x="876" y="26" text-anchor="end" font-family="'Brush Script MT', 'Segoe Script', 'URW Chancery L', cursive" font-style="italic" font-size="24" fill="#FDF0D5" opacity="0.92">Stack</text>
 </svg>
