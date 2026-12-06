@@ -1,103 +1,81 @@
-<h1 align="center">Hi, I'm Suraj</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=70A5FD&background=1A1B27&center=true&vCenter=true&width=600&height=48&lines=Adobe+Campaign+Technical+Consultant;Adobe+Campaign+Classic+v7%2Fv8;Marketing+Automation;Linux+%26+Infrastructure;VoIP+%26+Open+Source+Technologies" alt="Typing animation: Adobe Campaign Technical Consultant, Adobe Campaign Classic v7/v8, Marketing Automation, Linux and Infrastructure, VoIP and Open Source Technologies" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:24283B,100:414868&height=180&section=header&text=Suraj&fontSize=48&fontColor=C0CAF5&fontAlignY=35&desc=Adobe%20Campaign%20Technical%20Consultant&descSize=18&descAlignY=57&animation=fadeIn" alt="Header banner for Suraj - Adobe Campaign Technical Consultant" />
 </p>
 
 <p align="center">
-  <strong>Adobe Campaign Technical Consultant | Campaign Classic v7/v8 | Marketing Automation</strong>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=70A5FD&background=00000000&center=true&vCenter=true&width=600&height=40&lines=Adobe+Campaign+Technical+Consultant;Adobe+Campaign+Classic+v7%2Fv8;Marketing+Automation;Linux+%26+Infrastructure;VoIP+%26+Open+Source+Technologies" alt="Typing animation: Adobe Campaign Technical Consultant, Adobe Campaign Classic v7/v8, Marketing Automation, Linux and Infrastructure, VoIP and Open Source Technologies" />
 </p>
 
-```console
-suraj@github:~$ whoami
-Adobe Campaign Technical Consultant · Campaign Classic v7/v8
-Marketing Automation · Linux, Infrastructure & VoIP
+<p align="center">
+  <strong>Adobe Campaign Technical Consultant &nbsp;|&nbsp; Campaign Classic v7/v8 &nbsp;|&nbsp; Marketing Automation</strong>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=Adobe_Certified&message=Business_Practitioner_Expert&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="Adobe Certified Business Practitioner Expert" />
+</p>
+
+```yaml
+profile:
+  role: Adobe Campaign Technical Consultant
+  platform: Adobe Campaign Classic v7 / v8
+  focus:
+    - Platform Administration & Configuration
+    - Workflow Configuration & Troubleshooting
+    - Schema Design, Data Modelling & SQL
+    - JavaScript Customisation, XML & Technical Investigation
+  foundation: Linux, ISP Networking, Docker, Asterisk, VICIdial & Mautic
 ```
 
 I work primarily with **Adobe Campaign Classic (v7/v8)** across platform administration, configuration, workflows, data modelling, and technical troubleshooting. My work in enterprise marketing automation is backed by hands-on experience in Linux administration, ISP networking, and VoIP infrastructure.
 
-<p align="left">
-  <img src="https://img.shields.io/static/v1?label=Adobe_Certified&message=Business_Practitioner_Expert&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="Adobe Certified Business Practitioner Expert" />
+---
+
+<h2 align="center">Expertise & Technical Foundation</h2>
+
+| Adobe Campaign Expertise | Technical Foundation |
+| :--- | :--- |
+| **Platform & Administration** — configuration and administration across **Adobe Campaign Classic v7/v8** | **Networking & ISP** — ISP technical support and networking across LAN/WAN, TCP/IP, subnetting, DNS, and DHCP |
+| **Workflows** — workflow configuration, debugging, and troubleshooting | **Linux & Web** — Linux server administration, web server maintenance, and Docker |
+| **Data & Schemas** — schema design, management, data modelling, and **SQL** database operations | **VoIP Infrastructure** — maintaining and troubleshooting **Asterisk** and **VICIdial** systems |
+| **Customisation & Analysis** — **JavaScript** scripting, **XML** configuration, and technical problem resolution | **Scripting & Open Source** — Python, Bash, JavaScript automation, plus **Mautic** marketing automation and email delivery |
+
+---
+
+<h2 align="center">Tech Stack</h2>
+
+| Category | Technologies |
+| :--- | :--- |
+| **Adobe & Marketing Automation** | <img src="https://img.shields.io/static/v1?label=Adobe&message=Campaign_Classic_v7%2Fv8&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="Adobe Campaign Classic v7/v8" /> <img src="https://img.shields.io/static/v1?label=Automation&message=Mautic&color=70A5FD&labelColor=1A1B27&style=flat-square&logo=mautic&logoColor=white" alt="Mautic" /> |
+| **Programming & Scripting** | <img height="32" src="https://skillicons.dev/icons?i=python,js,bash&theme=dark" alt="Python, JavaScript, and Bash" /> &nbsp; <img src="https://img.shields.io/static/v1?label=Query&message=SQL&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="SQL" /> <img src="https://img.shields.io/static/v1?label=Markup&message=XML&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="XML" /> |
+| **Infrastructure** | <img height="32" src="https://skillicons.dev/icons?i=linux,docker,nginx,git&theme=dark" alt="Linux, Docker, Nginx, and Git" /> |
+| **Databases** | <img height="32" src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL and PostgreSQL" /> |
+| **VoIP & Networking** | <img src="https://img.shields.io/static/v1?label=VoIP&message=Asterisk&color=70A5FD&labelColor=1A1B27&style=flat-square&logo=asterisk&logoColor=white" alt="Asterisk" /> <img src="https://img.shields.io/static/v1?label=Dialer&message=VICIdial&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="VICIdial" /> <img src="https://img.shields.io/static/v1?label=Protocol&message=SIP&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="SIP" /> <img src="https://img.shields.io/static/v1?label=Network&message=TCP%2FIP&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="TCP/IP" /> |
+
+---
+
+<h2 align="center">Currently Exploring</h2>
+
+<p align="center">
+  <sub>Technologies I am actively learning and experimenting with outside of day-to-day consulting work</sub>
 </p>
 
-## Adobe Campaign Expertise
-
-- **Platform & Workflows:** Administration, platform configuration, and workflow configuration and troubleshooting in **Adobe Campaign Classic v7/v8**.
-- **Data & Schemas:** Schema design and management, data modelling, and relational querying and database operations using **SQL**.
-- **Customisation & Investigation:** **JavaScript** scripting and customisation, **XML** configuration, and structured technical investigation and problem resolution across marketing automation processes.
-- **Certification:** Adobe Certified Business Practitioner Expert.
-
-## Technical Foundation
-
-My background outside enterprise marketing automation forms the systems foundation I rely on day to day:
-
-- **Networking & ISP Infrastructure:** ISP technical support and networking across LAN/WAN, TCP/IP, subnetting, DNS, and DHCP.
-- **Linux & Infrastructure:** Linux system administration, web server maintenance, Docker, and open-source tooling.
-- **VoIP Systems:** Running and troubleshooting **Asterisk** and **VICIdial** VoIP infrastructure.
-- **Scripting & Open-Source Automation:** Writing automation and operational scripts in Python, Bash, and JavaScript, plus marketing automation and email delivery with **Mautic**.
-
-## Tech Stack
-
-**Adobe and Marketing Automation**
-
-<p align="left">
-  <img src="https://img.shields.io/static/v1?label=Adobe&message=Campaign_Classic_v7%2Fv8&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="Adobe Campaign Classic v7/v8 badge" />
-  <img src="https://img.shields.io/static/v1?label=Marketing_Automation&message=Mautic&color=70A5FD&labelColor=1A1B27&style=flat-square&logo=mautic&logoColor=white" alt="Mautic badge" />
+<p align="center">
+  <img height="36" src="https://skillicons.dev/icons?i=kubernetes,ansible,terraform,prometheus,grafana&theme=dark" alt="Kubernetes, Ansible, Terraform, Prometheus, and Grafana icons" />
 </p>
 
-**Programming and Scripting**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,bash&theme=dark" alt="Python, JavaScript, and Bash icons" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/static/v1?label=Database&message=SQL&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="SQL badge" />
-  <img src="https://img.shields.io/static/v1?label=Markup&message=XML&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="XML badge" />
-</p>
-
-**Infrastructure**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,docker,nginx,git&theme=dark" alt="Linux, Docker, Nginx, and Git icons" />
-</p>
-
-**Databases**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL and PostgreSQL icons" />
-</p>
-
-**VoIP and Networking**
-
-<p align="left">
-  <img src="https://img.shields.io/static/v1?label=VoIP&message=Asterisk&color=70A5FD&labelColor=1A1B27&style=flat-square&logo=asterisk&logoColor=white" alt="Asterisk VoIP badge" />
-  <img src="https://img.shields.io/static/v1?label=Dialer&message=VICIdial&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="VICIdial badge" />
-  <img src="https://img.shields.io/static/v1?label=Protocol&message=SIP&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="SIP protocol badge" />
-  <img src="https://img.shields.io/static/v1?label=Networking&message=TCP%2FIP&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="TCP/IP networking badge" />
-</p>
-
-## Currently Exploring
-
-Technologies I am actively learning and experimenting with outside of day-to-day consulting work:
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=kubernetes,ansible,terraform,prometheus,grafana&theme=dark" alt="Kubernetes, Ansible, Terraform, Prometheus, and Grafana icons" />
-</p>
-
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/static/v1?label=Virtualization&message=Proxmox&color=BF91F3&labelColor=1A1B27&style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox badge" />
   <img src="https://img.shields.io/static/v1?label=Identity&message=Keycloak&color=BF91F3&labelColor=1A1B27&style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak badge" />
 </p>
 
-## GitHub Stats
+---
+
+<h2 align="center">GitHub Activity</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=surajk027&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics for surajk027" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=surajk027&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages for surajk027" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=surajk027&show_icons=true&theme=tokyonight&border_color=414868" alt="GitHub statistics for surajk027" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=surajk027&layout=compact&theme=tokyonight&border_color=414868" alt="Most used programming languages for surajk027" />
 </p>
-
-## Contribution Activity
 
 <p align="center">
   <picture>
@@ -107,13 +85,19 @@ Technologies I am actively learning and experimenting with outside of day-to-day
   </picture>
 </p>
 
-## Contact & Links
+---
+
+<h2 align="center">Connect</h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/surajkushwaha027/">
-    <img src="https://img.shields.io/static/v1?label=LinkedIn&message=Connect&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="LinkedIn profile link" />
+    <img src="https://img.shields.io/static/v1?label=LinkedIn&message=surajkushwaha027&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="LinkedIn profile link" />
   </a>
   <a href="mailto:surajkushwaha027@gmail.com">
-    <img src="https://img.shields.io/static/v1?label=Email&message=Say_Hello&color=38BDAE&labelColor=1A1B27&style=flat-square" alt="Email contact link" />
+    <img src="https://img.shields.io/static/v1?label=Email&message=surajkushwaha027@gmail.com&color=38BDAE&labelColor=1A1B27&style=flat-square" alt="Email contact link" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:24283B,100:414868&height=90&section=footer" alt="Footer banner" />
 </p>
