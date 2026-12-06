@@ -1,38 +1,62 @@
 <h1 align="center">Hi, I'm Suraj</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=70A5FD&background=1A1B27&center=true&vCenter=true&width=600&height=48&lines=Adobe+Campaign+Support+Engineer;Linux+and+Infrastructure;VoIP+and+Asterisk;Exploring+Open+Source+Technologies" alt="Typing animation: Adobe Campaign Support Engineer, Linux and Infrastructure, VoIP and Asterisk, Exploring Open Source Technologies" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=70A5FD&background=1A1B27&center=true&vCenter=true&width=600&height=48&lines=Adobe+Campaign+Technical+Consultant;Adobe+Campaign+Classic+v7%2Fv8;Marketing+Automation;Linux+%26+Infrastructure;VoIP+%26+Open+Source+Technologies" alt="Typing animation: Adobe Campaign Technical Consultant, Adobe Campaign Classic v7/v8, Marketing Automation, Linux and Infrastructure, VoIP and Open Source Technologies" />
+</p>
+
+<p align="center">
+  <strong>Adobe Campaign Technical Consultant | Campaign Classic v7/v8 | Marketing Automation</strong>
 </p>
 
 ```console
 suraj@github:~$ whoami
-Product Support Engineer · Adobe Campaign Classic
-Linux, networking, VoIP, and open-source tooling
+Adobe Campaign Technical Consultant · Campaign Classic v7/v8
+Marketing Automation · Linux, Infrastructure & VoIP
 ```
 
-I work as a Product Support Engineer focusing on Adobe Campaign Classic. My background spans Linux server administration, ISP networking, and VoIP infrastructure, and I spend my spare time learning how systems work and building practical tools with open-source software.
+I work primarily with **Adobe Campaign Classic (v7/v8)** across platform administration, configuration, workflows, data modelling, and technical troubleshooting. My work in enterprise marketing automation is backed by hands-on experience in Linux administration, ISP networking, and VoIP infrastructure.
 
 <p align="left">
-  <img src="https://img.shields.io/static/v1?label=Certified&message=Adobe_Campaign_Classic_Business_Practitioner_Expert&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="Adobe Campaign Classic Business Practitioner Expert certification badge" />
+  <img src="https://img.shields.io/static/v1?label=Adobe_Certified&message=Business_Practitioner_Expert&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="Adobe Certified Business Practitioner Expert" />
 </p>
 
-## About Me
+## Adobe Campaign Expertise
 
-- **Day job:** Product Support Engineer for **Adobe Campaign Classic (v7/v8)** — handling platform configuration, workflow troubleshooting, schema management, and issue investigation.
-- **Systems & web:** Linux administration, web server maintenance, Docker, and open-source infrastructure tooling.
-- **Networking & VoIP:** Prior experience in ISP technical support (LAN/WAN, TCP/IP, DNS, DHCP) and managing VoIP infrastructure with **Asterisk** and **VICIdial**.
-- **Scripting & automation:** Writing practical scripts and debugging integrations using Python, JavaScript, SQL, Bash, and XML, along with marketing automation and email delivery work in **Mautic**.
-- **Interests:** Digging into underlying system internals, self-hosting, and experimenting with open-source software.
+- **Platform & Workflows:** Administration, platform configuration, and workflow configuration and troubleshooting in **Adobe Campaign Classic v7/v8**.
+- **Data & Schemas:** Schema design and management, data modelling, and relational querying and database operations using **SQL**.
+- **Customisation & Investigation:** **JavaScript** scripting and customisation, **XML** configuration, and structured technical investigation and problem resolution across marketing automation processes.
+- **Certification:** Adobe Certified Business Practitioner Expert.
+
+## Technical Foundation
+
+My background outside enterprise marketing automation forms the systems foundation I rely on day to day:
+
+- **Networking & ISP Infrastructure:** ISP technical support and networking across LAN/WAN, TCP/IP, subnetting, DNS, and DHCP.
+- **Linux & Infrastructure:** Linux system administration, web server maintenance, Docker, and open-source tooling.
+- **VoIP Systems:** Running and troubleshooting **Asterisk** and **VICIdial** VoIP infrastructure.
+- **Scripting & Open-Source Automation:** Writing automation and operational scripts in Python, Bash, and JavaScript, plus marketing automation and email delivery with **Mautic**.
 
 ## Tech Stack
 
-**Programming and scripting**
+**Adobe and Marketing Automation**
+
+<p align="left">
+  <img src="https://img.shields.io/static/v1?label=Adobe&message=Campaign_Classic_v7%2Fv8&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="Adobe Campaign Classic v7/v8 badge" />
+  <img src="https://img.shields.io/static/v1?label=Marketing_Automation&message=Mautic&color=70A5FD&labelColor=1A1B27&style=flat-square&logo=mautic&logoColor=white" alt="Mautic badge" />
+</p>
+
+**Programming and Scripting**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,bash&theme=dark" alt="Python, JavaScript, and Bash icons" />
 </p>
 
-**Operating systems and infrastructure**
+<p align="left">
+  <img src="https://img.shields.io/static/v1?label=Database&message=SQL&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="SQL badge" />
+  <img src="https://img.shields.io/static/v1?label=Markup&message=XML&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="XML badge" />
+</p>
+
+**Infrastructure**
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=linux,docker,nginx,git&theme=dark" alt="Linux, Docker, Nginx, and Git icons" />
@@ -44,17 +68,18 @@ I work as a Product Support Engineer focusing on Adobe Campaign Classic. My back
   <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" alt="MySQL and PostgreSQL icons" />
 </p>
 
-**Networking and VoIP**
+**VoIP and Networking**
 
 <p align="left">
   <img src="https://img.shields.io/static/v1?label=VoIP&message=Asterisk&color=70A5FD&labelColor=1A1B27&style=flat-square&logo=asterisk&logoColor=white" alt="Asterisk VoIP badge" />
+  <img src="https://img.shields.io/static/v1?label=Dialer&message=VICIdial&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="VICIdial badge" />
   <img src="https://img.shields.io/static/v1?label=Protocol&message=SIP&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="SIP protocol badge" />
-  <img src="https://img.shields.io/static/v1?label=Networking&message=TCP/IP&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="TCP/IP networking badge" />
+  <img src="https://img.shields.io/static/v1?label=Networking&message=TCP%2FIP&color=70A5FD&labelColor=1A1B27&style=flat-square" alt="TCP/IP networking badge" />
 </p>
 
 ## Currently Exploring
 
-Tools and infrastructure concepts I am actively learning and experimenting with in homelab setups:
+Technologies I am actively learning and experimenting with outside of day-to-day consulting work:
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=kubernetes,ansible,terraform,prometheus,grafana&theme=dark" alt="Kubernetes, Ansible, Terraform, Prometheus, and Grafana icons" />
