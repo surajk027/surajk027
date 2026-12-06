@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="38" viewBox="0 0 900 38" role="img" aria-label="CONNECT">
+  <defs>
+    <pattern id="hatchBar" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="5" stroke="#669BBC" stroke-width="1.25" />
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="900" height="38" rx="2" fill="#003049" />
+  <rect x="0" y="0" width="6" height="38" fill="#C1121F" />
+  <text x="20" y="24" font-family="'Montserrat', 'Helvetica Neue', 'Liberation Sans', Arial, sans-serif" font-size="13.5" font-weight="800" letter-spacing="2.4" fill="#FDF0D5">CONNECT</text>
+  <rect x="126" y="13" width="752" height="12" fill="url(#hatchBar)" />
+  <text x="876" y="26" text-anchor="end" font-family="'Brush Script MT', 'Segoe Script', 'URW Chancery L', cursive" font-style="italic" font-size="24" fill="#FDF0D5" opacity="0.92">Connect</text>
+</svg>
